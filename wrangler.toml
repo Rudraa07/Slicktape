@@ -1,4 +1,4 @@
-name = "mixtape"
+name = "slicktape"
 main = "worker.js"
 compatibility_date = "2025-01-01"
 
